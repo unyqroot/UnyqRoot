@@ -4,6 +4,8 @@
   const mobileOverlay = document.querySelector('[data-mobile-overlay]');
   const menuBtn = document.querySelector('[data-menu-toggle]');
   const themeButtons = document.querySelectorAll('[data-theme-toggle]');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
   function applyTheme(theme) {
     document.body.setAttribute('data-theme', theme);
@@ -21,6 +23,7 @@
   } catch (_) {
     storedTheme = null;
   }
+
   const preferredTheme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
   applyTheme(storedTheme || preferredTheme);
 
@@ -37,18 +40,37 @@
     });
   });
 
-  function onScroll() {
-    if (!header) return;
-    header.classList.toggle('scrolled', window.scrollY > 80);
+  function updateOnScroll() {
+    if (header) header.classList.toggle('scrolled', window.scrollY > 72);
+
+    if (prefersReducedMotion) return;
 
     const heroBg = document.querySelector('.hero-bg');
     const quote = document.querySelector('[data-parallax]');
-    if (heroBg) heroBg.style.setProperty('--parallax', `${window.scrollY * 0.15}px`);
-    if (quote) quote.style.transform = `translateY(${window.scrollY * 0.08}px)`;
+
+    if (heroBg && window.innerWidth > 860) {
+      heroBg.style.setProperty('--parallax', `${window.scrollY * 0.13}px`);
+    }
+
+    if (quote && window.innerWidth > 860) {
+      quote.style.transform = `translate3d(0, ${window.scrollY * 0.06}px, 0)`;
+    }
   }
 
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  let scrollTicking = false;
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      window.requestAnimationFrame(() => {
+        updateOnScroll();
+        scrollTicking = false;
+      });
+    },
+    { passive: true }
+  );
+  updateOnScroll();
 
   if (menuBtn && mobileOverlay) {
     menuBtn.addEventListener('click', () => {
@@ -68,34 +90,52 @@
 
   const revealEls = document.querySelectorAll('.reveal');
   if (revealEls.length) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.2 }
-    );
-    revealEls.forEach((el) => io.observe(el));
+    revealEls.forEach((el, index) => {
+      el.style.setProperty('--reveal-delay', `${Math.min(index * 42, 420)}ms`);
+    });
+
+    if (prefersReducedMotion) {
+      revealEls.forEach((el) => el.classList.add('visible'));
+    } else {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              io.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.14, rootMargin: '0px 0px -12% 0px' }
+      );
+      revealEls.forEach((el) => io.observe(el));
+    }
   }
 
-  const tiltCards = document.querySelectorAll('[data-tilt]');
-  tiltCards.forEach((card) => {
-    card.addEventListener('mousemove', (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-      const rx = ((y / rect.height) - 0.5) * -10;
-      const ry = ((x / rect.width) - 0.5) * 12;
-      card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+  if (!prefersReducedMotion && hasFinePointer) {
+    const tiltCards = document.querySelectorAll('[data-tilt]');
+    tiltCards.forEach((card) => {
+      let rafId = null;
+      card.addEventListener('pointermove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const rx = ((y / rect.height) - 0.5) * -7;
+        const ry = ((x / rect.width) - 0.5) * 8;
+
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = requestAnimationFrame(() => {
+          card.style.setProperty('--tilt-x', `${rx}deg`);
+          card.style.setProperty('--tilt-y', `${ry}deg`);
+        });
+      });
+
+      card.addEventListener('pointerleave', () => {
+        card.style.setProperty('--tilt-x', '0deg');
+        card.style.setProperty('--tilt-y', '0deg');
+      });
     });
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
-    });
-  });
+  }
 
   document.querySelectorAll('a[href^="#"]').forEach((link) => {
     link.addEventListener('click', (e) => {
@@ -179,4 +219,8 @@
       });
     });
   }
+
+  requestAnimationFrame(() => {
+    document.body.classList.add('is-loaded');
+  });
 })();
