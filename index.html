@@ -1,277 +1,423 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>UnyqRoot | Rooted in Nature</title>
-    <meta
-      name="description"
-      content="Premium herbal formulations crafted from ethically sourced botanicals."
-    />
-    <link rel="icon" type="image/png" href="assets/images/logo.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Lora:wght@400;500;600&family=Playfair+Display:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body data-page="home">
-    <div class="site-noise" aria-hidden="true"></div>
-    <div class="page-transition" data-page-transition>
-      <svg class="page-transition__leaf" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-        <path d="M50 11C34 16 20 28 14 51C34 48 47 39 50 11Z" fill="currentColor" />
-        <path d="M18 46C29 37 38 29 50 17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
-      </svg>
-    </div>
-    <div class="scroll-progress"><div class="scroll-progress__bar"></div></div>
-    <div class="cursor-dot"></div>
-    <div class="cursor-ring"><span></span></div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UnyqRoot | Premium Herbal Wellness & Botanical Formulations</title>
+  <meta name="description" content="Discover UnyqRoot premium herbal wellness formulas crafted from ethically sourced botanicals, including adaptogen tinctures, teas, and capsules for daily ritual.">
+  <meta name="keywords" content="herbal wellness, botanical formulations, ashwagandha tincture, ayurvedic supplements, adaptogen tea, brahmi supplement, premium herbal brand">
+  <link rel="canonical" href="https://unyqroot.com/">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="UnyqRoot">
+  <meta property="og:title" content="UnyqRoot | Premium Herbal Wellness & Botanical Formulations">
+  <meta property="og:description" content="Rooted in Nature. Refined for You. Explore luxury botanical formulas made for sleep, focus, and vitality rituals.">
+  <meta property="og:image" content="https://picsum.photos/seed/1471193945509-9ad0617afabf/1600/1000">
+  <meta property="og:url" content="https://unyqroot.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UnyqRoot">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UnyqRoot | Premium Herbal Wellness & Botanical Formulations">
+  <meta name="twitter:description" content="Explore premium tinctures, teas, and capsules from UnyqRoot.">
+  <meta name="twitter:image" content="https://picsum.photos/seed/1471193945509-9ad0617afabf/1600/1000">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "UnyqRoot",
+    "url": "https://unyqroot.com",
+    "logo": "https://unyqroot.com/assets/images/UnyqRoot_Black.png",
+    "sameAs": [
+      "https://www.instagram.com/unyqroot",
+      "https://www.pinterest.com/unyqroot",
+      "https://www.linkedin.com/company/unyqroot",
+      "https://www.crunchbase.com/organization/unyqroot"
+    ],
+    "description": "UnyqRoot is a premium herbal wellness brand creating luxury botanical formulations rooted in traditional plant intelligence.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1801 Mission Street",
+      "addressLocality": "San Francisco",
+      "addressRegion": "CA",
+      "postalCode": "94103",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "UnyqRoot",
+    "url": "https://unyqroot.com",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://unyqroot.com/ingredients.html?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How are UnyqRoot botanicals sourced?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We partner directly with regenerative farms and small herbal cooperatives in India, Sri Lanka, and the Himalayas, prioritizing traceability, fair pay, and low-impact harvesting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are your formulas additive-free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every UnyqRoot formula is free from synthetic fillers, artificial flavoring, and unnecessary binders so botanical potency stays uncompromised."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where should I begin with UnyqRoot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most first-time customers begin with Moonroot Restore for evening recovery or Dawnleaf Clarity for focused mornings."
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "UnyqRoot",
+    "url": "https://unyqroot.com",
+    "telephone": "+1-415-555-0142",
+    "email": "hello@unyqroot.com",
+    "priceRange": "$$$",
+    "image": "https://picsum.photos/seed/1471193945509-9ad0617afabf/1600/1000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1801 Mission Street",
+      "addressLocality": "San Francisco",
+      "addressRegion": "CA",
+      "postalCode": "94103",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://unyqroot.com/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "UnyqRoot Featured Reviews",
+    "itemListElement": [
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "Anaya Pierce"},
+        "reviewRating": {"@type": "Rating", "ratingValue": "5"},
+        "reviewBody": "Moonroot Restore has become the anchor of my nighttime ritual. It calms without leaving me groggy."
+      },
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "Nikhil Hart"},
+        "reviewRating": {"@type": "Rating", "ratingValue": "5"},
+        "reviewBody": "Dawnleaf Clarity gives me focus and steadiness through long creative sessions."
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <header class="site-header">
-      <nav class="nav">
-        <a class="nav__brand" href="index.html" aria-label="UnyqRoot home">
-          <img src="assets/images/logo.png" alt="UnyqRoot logo" loading="eager" />
-        </a>
-        <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Open menu" data-nav-toggle>
-          <span></span>
-        </button>
-        <div class="nav__menu" data-nav-menu>
-          <ul class="nav__links">
-            <li><a href="index.html" aria-current="page">Home</a></li>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="ingredients.html">Ingredients</a></li>
-            <li><a href="journal.html">Journal</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-          <a class="nav__cta" href="products.html">Explore Products</a>
-        </div>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="logo" aria-label="UnyqRoot homepage">
+        <img class="logo-dark" src="assets/images/UnyqRoot_Golden.png" alt="UnyqRoot premium herbal wellness logo">
+        <img class="logo-light" src="assets/images/UnyqRoot_Black.png" alt="" aria-hidden="true">
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="ingredients.html">Ingredients</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact</a>
       </nav>
-    </header>
+      <a class="btn btn-ghost" href="products.html" aria-label="Shop now">Shop Now</a>
+      <button class="theme-toggle" data-theme-toggle aria-label="Switch theme" aria-pressed="false">Light Mode</button>
+      <button class="hamburger" data-menu-toggle aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
 
-    <main>
-      <section class="hero hero--home">
-        <div class="container">
-          <div class="hero__content">
-            <span class="eyebrow">Premium Herbal Brand</span>
-            <h1 class="hero__title">Rooted in Nature. <em>Refined for You.</em></h1>
-            <p class="hero__text lead">
-              Premium herbal formulations crafted from ethically sourced botanicals, designed to bring ritual,
-              potency, and quiet luxury into everyday wellness.
-            </p>
-            <div class="hero__actions">
-              <a class="button" href="products.html">Explore Products</a>
-              <a class="button" href="about.html" style="background: transparent; color: var(--color-black); border: 1px solid var(--color-border);">Our Philosophy</a>
-            </div>
-          </div>
-          <div class="hero__logo-panel fade-in">
-            <div class="hero__logo-wrap">
-              <img src="assets/images/logo.png" alt="UnyqRoot circular hand-lettered logo" loading="eager" />
-            </div>
-          </div>
-        </div>
-        <div class="hero__roots" aria-hidden="true">
-          <svg viewBox="0 0 1440 160" fill="none">
-            <path d="M3 27C145 115 232 12 355 67C451 109 521 156 671 104C786 64 884 13 1012 73C1122 125 1246 125 1437 46" stroke="currentColor" stroke-width="2"/>
-            <path d="M237 54C254 85 255 112 241 158M489 63C474 95 463 122 467 158M764 84C768 110 780 132 804 158M1017 74C1008 98 1000 124 1007 158M1216 88C1232 113 1244 132 1270 158" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-        </div>
-      </section>
+  <div class="mobile-overlay" data-mobile-overlay>
+    <nav aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="ingredients.html">Ingredients</a>
+      <a href="journal.html">Journal</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
 
-      <div class="marquee" aria-label="Brand values">
-        <div class="marquee__track">
-          <span>Ethically Sourced</span>
-          <span>Ancient Wisdom</span>
-          <span>Pure Botanicals</span>
-          <span>Zero Additives</span>
-          <span>Hand-Crafted</span>
-          <span>Bioactive</span>
-          <span>Ethically Sourced</span>
-          <span>Ancient Wisdom</span>
-          <span>Pure Botanicals</span>
-          <span>Zero Additives</span>
-          <span>Hand-Crafted</span>
-          <span>Bioactive</span>
-        </div>
-      </div>
-
-      <section class="section">
-        <div class="container">
-          <div class="section-heading fade-up">
-            <span class="eyebrow">Philosophy</span>
-            <h2>Three principles behind every formula.</h2>
-            <p class="lead">
-              We work at the intersection of herbal intelligence, ethical sourcing, and elevated ritual design.
-            </p>
-          </div>
-          <div class="philosophy-grid">
-            <article class="philosophy-card">
-              <svg class="philosophy-card__icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-                <path d="M50 10C35 15 22 28 16 51C35 48 47 38 50 10Z" stroke="currentColor" stroke-width="2.5" />
-                <path d="M20 46C28 39 37 31 49 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
-              </svg>
-              <h3>Purity</h3>
-              <p>Clean formulas with no unnecessary fillers, additives, or synthetic shortcuts.</p>
-            </article>
-            <article class="philosophy-card">
-              <svg class="philosophy-card__icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-                <path d="M33 8C42 19 47 28 47 37C47 47 40 54 32 54C24 54 17 47 17 37C17 28 23 20 33 8Z" stroke="currentColor" stroke-width="2.5" />
-              </svg>
-              <h3>Potency</h3>
-              <p>Bioactive extraction methods that protect delicate compounds and preserve efficacy.</p>
-            </article>
-            <article class="philosophy-card">
-              <svg class="philosophy-card__icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-                <path d="M33 10C27 14 19 23 19 34C19 45 25 53 33 53C41 53 47 45 47 34C47 23 39 14 33 10Z" stroke="currentColor" stroke-width="2.5" />
-                <path d="M33 22V54" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
-                <path d="M33 33C27 28 24 24 19 22M33 38C39 33 42 29 47 27" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
-              </svg>
-              <h3>Respect</h3>
-              <p>Thoughtful relationships with growers, origins, and the knowledge traditions we learn from.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <div class="section-divider" aria-hidden="true">
-        <svg viewBox="0 0 1200 60" fill="none">
-          <path d="M1 31C111 11 233 53 356 31C469 11 585 11 695 31C806 51 919 51 1033 31C1092 21 1144 17 1199 29" stroke="currentColor" stroke-width="2"/>
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-bg" style="background-image:url('https://picsum.photos/seed/1471193945509-9ad0617afabf/1600/1000');" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true">
+        <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <filter id="noiseFilter">
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+          </filter>
+          <rect width="100%" height="100%" filter="url(#noiseFilter)" opacity="0.18"/>
         </svg>
       </div>
+      <div class="container hero-content reveal">
+        <div class="hero-shell">
+          <span class="section-label">PREMIUM HERBAL BRAND</span>
+          <h1>Rooted in Nature.<br><em>Refined for You.</em></h1>
+          <p class="hero-sub">Premium herbal formulations crafted from ethically sourced botanicals, designed to bring ritual, potency, and quiet luxury into everyday wellness.</p>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="products.html">Explore Collection</a>
+          <a class="btn btn-ghost" href="about.html">Our Philosophy</a>
+        </div>
+      </div>
+    </section>
 
-      <section class="section">
-        <div class="container">
-          <div class="section-heading fade-up">
-            <span class="eyebrow">Featured Products</span>
-            <h2>Signature rituals from the UnyqRoot collection.</h2>
-          </div>
-          <div class="featured-grid">
-            <article class="product-card">
-              <div class="product-card__image">
-                <img src="https://picsum.photos/800/600?random=11" alt="Moonroot Restore tincture bottle" loading="lazy" />
-              </div>
-              <div class="product-card__body">
-                <div class="product-card__top">
-                  <span class="product-card__tag">Tincture</span>
-                  <span class="price-tag">$64</span>
-                </div>
-                <h3 class="product-card__name">Moonroot Restore</h3>
-                <p>Evening calm with ashwagandha, holy basil, and spiced roots.</p>
-                <a class="product-card__button" href="products.html">Add to Ritual</a>
-              </div>
-            </article>
-            <article class="product-card">
-              <div class="product-card__image">
-                <img src="https://picsum.photos/800/600?random=12" alt="Dawnleaf Clarity tea blend" loading="lazy" />
-              </div>
-              <div class="product-card__body">
-                <div class="product-card__top">
-                  <span class="product-card__tag">Tea</span>
-                  <span class="price-tag">$38</span>
-                </div>
-                <h3 class="product-card__name">Dawnleaf Clarity</h3>
-                <p>Bright brahmi and citrus peel for focused mornings without jitters.</p>
-                <a class="product-card__button" href="products.html">Add to Ritual</a>
-              </div>
-            </article>
-            <article class="product-card">
-              <div class="product-card__image">
-                <img src="https://picsum.photos/800/600?random=13" alt="Radiant Root capsule bottle" loading="lazy" />
-              </div>
-              <div class="product-card__body">
-                <div class="product-card__top">
-                  <span class="product-card__tag">Capsules</span>
-                  <span class="price-tag">$52</span>
-                </div>
-                <h3 class="product-card__name">Radiant Root</h3>
-                <p>Amla, saffron, and antioxidant botanicals for daily vitality support.</p>
-                <a class="product-card__button" href="products.html">Add to Ritual</a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">Ethically Sourced · Ancient Wisdom · Pure Botanicals · Zero Additives · Hand-Crafted · Bioactive · Ethically Sourced · Ancient Wisdom · Pure Botanicals · Zero Additives · Hand-Crafted · Bioactive ·</div>
+    </div>
 
-      <section class="section section--dark promise">
-        <div class="container">
-          <div class="promise__line"></div>
-          <blockquote class="promise__quote">Every drop carries the intelligence of the earth.</blockquote>
-          <div class="promise__line" style="margin-top: 28px;"></div>
+    <section class="section section-angled" id="philosophy">
+      <div class="container">
+        <span class="section-label">PHILOSOPHY</span>
+        <h2 class="intro">Three principles behind every formula.</h2>
+        <div class="card-grid philosophy-grid">
+          <article class="glass-card reveal">
+            <span class="big-num">01</span>
+            <h3>Purity</h3>
+            <p>Purity begins before extraction. We source plants at peak maturity, from growers who treat soil as living medicine, then test every batch for heavy metals, adulterants, and pesticide residues.</p>
+            <p>Only what supports function remains. No synthetic fillers, no exaggerated claims, no compromise in what reaches your ritual.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="big-num">02</span>
+            <h3>Potency</h3>
+            <p>Every formulation is built around active compounds, not marketing trends. We pair traditional extraction methods with modern standardization to preserve bioactive integrity.</p>
+            <p>The result is felt consistency: clean focus, deep restoration, and energy that feels steady rather than forced.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="big-num">03</span>
+            <h3>Respect</h3>
+            <p>Respect guides how we formulate, source, and scale. We honor indigenous botanical knowledge, work with long-term farming partners, and insist on traceable supply chains.</p>
+            <p>When a formula reaches you, it carries care for land, people, and practice in equal measure.</p>
+          </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="section testimonials">
-        <div class="container">
-          <div class="section-heading fade-up">
-            <span class="eyebrow">Testimonials</span>
-            <h2>Rituals that feel as considered as they are effective.</h2>
-          </div>
-          <div class="testimonials__track" data-draggable-track>
-            <article class="testimonial-card">
-              <div class="testimonial-card__quote">“</div>
-              <p class="lead">The whole experience feels grounded and luxurious. Moonroot Restore changed my evenings within days.</p>
-              <p class="testimonial-card__author">PRIYA M / SPACE MONO / FOUNDER</p>
-            </article>
-            <article class="testimonial-card">
-              <div class="testimonial-card__quote">“</div>
-              <p class="lead">I love that UnyqRoot feels editorial and earthy at once. The teas have become part of my daily rhythm.</p>
-              <p class="testimonial-card__author">JASON L / SPACE MONO / DESIGNER</p>
-            </article>
-            <article class="testimonial-card">
-              <div class="testimonial-card__quote">“</div>
-              <p class="lead">Clear sourcing, beautiful packaging, and formulas that genuinely support focus and recovery.</p>
-              <p class="testimonial-card__author">ANIKA R / SPACE MONO / CREATIVE DIRECTOR</p>
-            </article>
-          </div>
+    <section class="section" id="featured-products">
+      <div class="container">
+        <span class="section-label">FEATURED PRODUCTS</span>
+        <h2 class="intro">Signature rituals from the UnyqRoot collection.</h2>
+        <div class="card-grid products-grid">
+          <article class="product-card reveal" data-tilt>
+            <div class="product-image">
+              <img src="https://picsum.photos/seed/1514996937319-344454492b37/1600/1000" loading="lazy" alt="Moonroot Restore ashwagandha tincture bottle by UnyqRoot">
+            </div>
+            <div class="product-content">
+              <div class="product-meta"><span>Tincture</span><strong>$64</strong></div>
+              <h3>Moonroot Restore</h3>
+              <p>A calming blend of ashwagandha, holy basil, and warming roots for evening nervous system restoration.</p>
+              <a class="btn btn-primary" href="products.html">Add to Ritual</a>
+            </div>
+          </article>
+          <article class="product-card reveal" data-tilt>
+            <div class="product-image">
+              <img src="https://picsum.photos/seed/1597318181409-cf64d0b5d8a2/1600/1000" loading="lazy" alt="Dawnleaf Clarity brahmi herbal tea blend by UnyqRoot">
+            </div>
+            <div class="product-content">
+              <div class="product-meta"><span>Tea</span><strong>$38</strong></div>
+              <h3>Dawnleaf Clarity</h3>
+              <p>Brahmi, citrus peel, and green botanicals crafted for bright morning cognition and grounded energy.</p>
+              <a class="btn btn-primary" href="products.html">Add to Ritual</a>
+            </div>
+          </article>
+          <article class="product-card reveal" data-tilt>
+            <div class="product-image">
+              <img src="https://picsum.photos/seed/1576092768241-dec231879fc3/1600/1000" loading="lazy" alt="Radiant Root amla and saffron antioxidant capsules by UnyqRoot">
+            </div>
+            <div class="product-content">
+              <div class="product-meta"><span>Capsules</span><strong>$52</strong></div>
+              <h3>Radiant Root</h3>
+              <p>Amla and saffron complex designed to support cellular protection, luminosity, and resilient vitality.</p>
+              <a class="btn btn-primary" href="products.html">Add to Ritual</a>
+            </div>
+          </article>
         </div>
-      </section>
-    </main>
+        <p style="margin-top:24px"><a class="text-gold" href="products.html">View Full Collection →</a></p>
+      </div>
+    </section>
 
-    <footer class="site-footer">
-      <div class="footer__grid">
-        <div class="footer__brand">
-          <img src="assets/images/logo.png" alt="UnyqRoot logo" loading="lazy" />
-          <p class="footer__tagline">Rooted in Nature. Refined for You.</p>
+    <section class="section quote-block">
+      <div class="container reveal" data-parallax>
+        <svg width="140" height="22" viewBox="0 0 140 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M2 12C26 2 44 2 70 12C96 22 114 22 138 12" stroke="#C9A84C" stroke-opacity="0.35" stroke-width="2"/>
+        </svg>
+        <blockquote>“Every drop carries the intelligence of the earth.”</blockquote>
+        <svg width="140" height="22" viewBox="0 0 140 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="margin-top:16px">
+          <path d="M2 10C26 20 44 20 70 10C96 0 114 0 138 10" stroke="#C9A84C" stroke-opacity="0.35" stroke-width="2"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="section-label">TESTIMONIALS</span>
+        <h2 class="intro">Rituals that feel as considered as they are effective.</h2>
+        <div class="card-grid testimonial-grid testimonial-scroll">
+          <article class="glass-card reveal">
+            <div class="stars" aria-label="5 star rating">★★★★★</div>
+            <p><em>“Moonroot Restore changed my evenings. Within a week I felt calmer, slept deeper, and woke without fatigue.”</em></p>
+            <div class="person"><span class="avatar" aria-hidden="true"></span><div><strong>Anaya Pierce</strong><br><span class="small-note">Creative Director</span></div></div>
+          </article>
+          <article class="glass-card reveal">
+            <div class="stars" aria-label="5 star rating">★★★★★</div>
+            <p><em>“Dawnleaf Clarity is the first adaptogen tea that feels elegant and truly functional. It sharpens my mornings without jitters.”</em></p>
+            <div class="person"><span class="avatar" aria-hidden="true"></span><div><strong>Nikhil Hart</strong><br><span class="small-note">Product Strategist</span></div></div>
+          </article>
+          <article class="glass-card reveal">
+            <div class="stars" aria-label="5 star rating">★★★★★</div>
+            <p><em>“Radiant Root gave my skin and energy a visible lift in under a month. The quality feels unmistakably premium.”</em></p>
+            <div class="person"><span class="avatar" aria-hidden="true"></span><div><strong>Sofia Lang</strong><br><span class="small-note">Holistic Practitioner</span></div></div>
+          </article>
         </div>
-        <div class="footer__links">
-          <h4>Quick Links</h4>
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="journal.html">Journal</a>
+      </div>
+    </section>
+
+    <section class="section cta-banner">
+      <div class="container reveal">
+        <h2>Begin your ritual.</h2>
+        <p>Join the UnyqRoot community for exclusive formulas, sourcing stories, and early access to new releases.</p>
+        <form class="newsletter" data-newsletter aria-label="Newsletter subscription form">
+          <input type="email" aria-label="Email address" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-primary" aria-label="Subscribe to newsletter">Subscribe</button>
+        </form>
+        <p class="small-note" data-form-note>No spam. Unsubscribe anytime. We respect your ritual.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <span class="section-label">FAQ</span>
+        <h2 class="intro">Questions before you begin.</h2>
+        <div class="faq-grid">
+          <article class="faq-item" data-faq>
+            <button class="faq-q" aria-label="How are UnyqRoot formulas tested?">How are UnyqRoot formulas tested?</button>
+            <div class="faq-a"><p>Each batch is third-party tested for heavy metals, microbial safety, and botanical identity to verify purity and potency standards.</p></div>
+          </article>
+          <article class="faq-item" data-faq>
+            <button class="faq-q" aria-label="Can I combine tinctures and capsules?">Can I combine tinctures and capsules?</button>
+            <div class="faq-a"><p>Yes. Most customers pair one core tincture with one capsule formula. See our <a class="text-gold" href="ingredients.html">ingredient glossary</a> for synergy guidance.</p></div>
+          </article>
+          <article class="faq-item" data-faq>
+            <button class="faq-q" aria-label="Where can I learn about ingredients?">Where can I learn about ingredients?</button>
+            <div class="faq-a"><p>Visit the UnyqRoot <a class="text-gold" href="ingredients.html">Botanical Encyclopedia</a> for origins, benefits, and clinical references for every major herb.</p></div>
+          </article>
         </div>
-        <div class="footer__links">
-          <h4>Products</h4>
-          <a href="products.html">Tinctures</a>
-          <a href="products.html">Teas</a>
-          <a href="ingredients.html">Ingredients</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="press-row" aria-label="As featured in">
+        <div class="press-logo">WELLNESS EDIT</div>
+        <div class="press-logo">BOTANICA JOURNAL</div>
+        <div class="press-logo">THE RITUAL REVIEW</div>
+        <div class="press-logo">EARTH & SCIENCE</div>
+      </div>
+      <div class="footer-grid" style="margin-top:32px">
+        <div>
+          <a href="index.html" class="logo" aria-label="UnyqRoot homepage">
+            <img class="logo-dark" src="assets/images/UnyqRoot_Golden.png" alt="UnyqRoot premium herbal wellness logo">
+        <img class="logo-light" src="assets/images/UnyqRoot_Black.png" alt="" aria-hidden="true">
+          </a>
+          <p>Rooted in Nature. Refined for You.</p>
+          <p class="small-note">Luxury botanical formulations built for modern rituals.</p>
         </div>
-        <div class="footer__links">
-          <h4>Connect</h4>
-          <div class="social-links">
-            <a href="#" aria-label="Instagram">
-              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.4" cy="6.8" r="1" fill="currentColor"/></svg>
+        <div>
+          <p class="footer-title">Quick Links</p>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-title">Products</p>
+          <div class="footer-links">
+            <a href="products.html">All Formulas</a>
+            <a href="products.html#moonroot-restore">Tinctures</a>
+            <a href="products.html#radiant-root">Capsules</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-title">Learn</p>
+          <div class="footer-links">
+            <a href="ingredients.html">Botanical Encyclopedia</a>
+            <a href="journal.html">Journal</a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed Research</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-title">Connect</p>
+          <div class="social-row">
+            <a class="icon-btn" href="https://www.instagram.com/unyqroot" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
             </a>
-            <a href="#" aria-label="Pinterest">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 4a8 8 0 0 0-2.6 15.6l1-4c-.3-.5-.5-1.3-.5-2c0-2 1.1-3.6 2.7-3.6c1.3 0 1.9 1 1.9 2.2c0 1.3-.9 3.2-1.3 5c-.4 1.5.8 2.7 2.2 2.7c2.7 0 4.6-3.5 4.6-7.6A7.1 7.1 0 0 0 12 4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            <a class="icon-btn" href="https://www.pinterest.com/unyqroot" target="_blank" rel="noopener" aria-label="Pinterest">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3C7 3 4 6.4 4 10.2c0 2.2.8 4.1 2.6 4.8.3.1.5 0 .6-.3l.5-1.9c.1-.2 0-.4-.2-.6-.4-.5-.7-1.2-.7-2.2 0-2.8 2.1-5.3 5.5-5.3 3 0 4.7 1.8 4.7 4.3 0 3.2-1.4 5.9-3.5 5.9-1.2 0-2.1-1-1.8-2.3.3-1.5.9-3 1-4 .1-.8-.4-1.5-1.3-1.5-1 0-1.8 1-1.8 2.5 0 .9.3 1.5.3 1.5l-1.2 5.1c-.4 1.7-.1 3.8 0 4h0.1c.2-.3 1.3-2 1.7-3.8l.4-1.5c.2.4 1 1 2.5 1 3.3 0 5.6-3 5.6-7.1C20 5.9 16.7 3 12 3z" fill="currentColor"/></svg>
             </a>
-            <a href="#" aria-label="Facebook">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M14 8h2V4h-2.4C11 4 9 6 9 8.6V11H7v4h2v5h4v-5h2.5l.5-4H13V8.9C13 8.3 13.4 8 14 8Z" fill="currentColor"/></svg>
+            <a class="icon-btn" href="https://www.linkedin.com/company/unyqroot" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 8.5h-3v10h3v-10zM5 7a1.75 1.75 0 1 0 0-3.5A1.75 1.75 0 0 0 5 7zM20.5 18.5v-5.4c0-2.9-1.6-4.2-3.7-4.2-1.7 0-2.5.9-3 1.6v-1.4h-3v9.4h3v-5.2c0-.3 0-.7.2-.9.2-.7.8-1.5 1.9-1.5 1.3 0 1.9 1 1.9 2.5v5.1h2.7z" fill="currentColor"/></svg>
             </a>
+          </div>
+          <div class="footer-links" style="margin-top:10px">
+            <a href="https://www.ayurveda.com" target="_blank" rel="noopener">Ayurvedic Institute</a>
+            <a href="https://www.americanherbalistsguild.com" target="_blank" rel="noopener">American Herbalists Guild</a>
+            <a href="https://www.crunchbase.com/organization/unyqroot" target="_blank" rel="noopener">Crunchbase</a>
           </div>
         </div>
       </div>
-      <div class="footer__bottom">
-        <span>© 2026 UnyqRoot</span>
-        <span>Crafted with intention</span>
+      <div class="footer-bottom">
+        <span>© 2026 UnyqRoot. Crafted with Intention.</span>
+        <span><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms</a> | <a href="shipping.html">Shipping</a></span>
       </div>
-    </footer>
+    </div>
+  </footer>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/animations.js"></script>
-  </body>
+  <script src="assets/js/main.js" defer></script>
+</body>
 </html>
